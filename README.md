@@ -1,2 +1,2 @@
 # free-synth
-Python based synthetizator project
+Python based synthetizator project. The goal of the project is to make a synthetizator, which can retune itself to different tunings while being played. This would allow playing with just intonation.
